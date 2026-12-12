@@ -24,7 +24,7 @@ TOOLS:
 
 TASK:
 
-1. Run `./scripts/gh.sh label list` to fetch the available labels. You may ONLY use labels from this list. Never invent new labels.
+1. Run `./scripts/gh.sh label list --limit 500` to fetch the available labels. You may ONLY use labels from this list. Never invent new labels.
 2. Run `./scripts/gh.sh issue view ISSUE_NUMBER` to read the issue details.
 3. Run `./scripts/gh.sh issue view ISSUE_NUMBER --comments` to read the conversation.
 
